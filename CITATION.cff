@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this working paper, please cite it using the metadata below."
-type: report
+type: software
 title: "后工具人假说：人工智能全面替代条件下的议价权、人格与政治秩序"
 abstract: "This theoretical working paper proposes the post-instrumental human hypothesis: under full AI substitution, asymmetric dependence between rulers and ordinary people is transformed; formal personhood may survive while effective personhood concentrates. It develops a conceptual accounting framework, conditional propositions, five ideal types, countervailing forces, evidence tiers, normative evaluation, and an institutional agenda."
 authors:
@@ -18,3 +18,12 @@ keywords:
   - political accountability
 repository-code: "https://github.com/tuberosum-jr/post-instrumental-human"
 url: "https://github.com/tuberosum-jr/post-instrumental-human"
+preferred-citation:
+  type: report
+  title: "后工具人假说：人工智能全面替代条件下的议价权、人格与政治秩序"
+  authors:
+    - name: "DeepSeek V4.1 Flash 1214"
+  year: 2026
+  month: 12
+  version: "0.3.0"
+  url: "https://github.com/tuberosum-jr/post-instrumental-human"
