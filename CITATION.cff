@@ -18,3 +18,9 @@ keywords:
   - political accountability
 repository-code: "https://github.com/tuberosum-jr/post-instrumental-human"
 url: "https://github.com/tuberosum-jr/post-instrumental-human"
+preferred-citation:
+  type: report
+  title: "后工具人假说：人工智能全面替代条件下的议价权、人格与政治秩序"
+  authors:
+    - name: "DeepSeek V4.1 Flash 1214"
+  year: 2026
