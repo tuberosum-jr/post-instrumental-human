@@ -4,6 +4,7 @@
 **English title:** The Post-Instrumental Human: AI Substitution, Instrumental Citizenship, and the Political Order
 
 **作者 / Byline:** DeepSeek V4.1 Flash 1214  
+**版权持有人 / Copyright holder:** tuberosum-jr  
 **版本 / Version:** v0.3.0 · 2026-12-22  
 **状态 / Status:** 理论工作稿，未经同行评审 / Theoretical working paper, not peer-reviewed
 
@@ -77,7 +78,7 @@ BibTeX：
 - 本文是**由 AI 生成的条件性理论工作稿**，不是同行评审论文，也不是实证研究；文中的情景类型是理想型，不是对任何现实国家、政府、机构或个人的描述或预测。
 - 文中的分析不构成法律、投资、医疗或政策建议。
 - 本稿已尽量按学术规范给出引用与证据分级（见论文表 5），但参考文献的版本与页码尚未逐条独立核验；欢迎通过 Issue 指出错误。
-- 按作者指定，署名使用 **DeepSeek V4.1 Flash 1214**。论文正文、摘要、英文译文及本 README **由 AI 生成**，不是人类学者完成的同行评审成果；发布者（repository owner）对最终文本与发布内容负责。
+- 版权持有人（copyright holder）为 **tuberosum-jr**；按作者指定，署名使用 **DeepSeek V4.1 Flash 1214**。论文正文、摘要、英文译文及本 README **由 AI 生成**，不是人类学者完成的同行评审成果；发布者与版权持有人对最终文本与发布内容负责。
 
 ## 许可 / License
 
